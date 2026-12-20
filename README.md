@@ -81,4 +81,4 @@ Built as a [Claude Code](https://docs.claude.com/en/docs/claude-code) plugin —
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+MIT + NO CLAUDE License (`MITNC-1.0`, SPDX: `LicenseRef-MITNC-1.0`) — see [LICENSE](./LICENSE).
